@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- JDBC Connection -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/sample</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">mghector@2844</property>
+
+         <property name="hibernate.dialect">
+    org.hibernate.dialect.MySQL8Dialect
+</property>
+        <!-- Show SQL in console -->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- Schema update (auto creates tables) -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- If you have entity classes, add them like this -->
+       
+       <mapping class="com.example.BookDemo.Book"/>
+       
+
+    </session-factory>
+</hibernate-configuration>
